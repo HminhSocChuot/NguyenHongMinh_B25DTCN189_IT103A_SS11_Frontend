@@ -7,86 +7,109 @@ body{
     font-family: sans-serif;
     font-size: 16px;
 }
+
 .header {
-    background-color: #C0392B;
-    height: 62px;
-    color: #FFFFFF;
     display: flex;
+    border: 1px solid gray;
     justify-content: space-between;
     align-items: center;
-    padding: 0 40px;
+    height: 62px;
+    background-color: #C0392B;
     position: sticky;
     top: 0;
 }
+
 .logo {
-    color:#FFFFFF;
+    margin: 0 410px;
+    color: #FFFFFF;
     font-weight: 700;
     font-size: 28px;
-    margin-left: 410px;
 }
-.nav-link {
+
+.navigation {
     display: flex;
     gap: 34.8px;
-    margin-right: 409.8px;
+    margin-right: 410px;
+
 }
-.link {
-    color: #DDDDDD;
-    font-size: 17px;
-    font-weight: 700;
+
+.nav-link {
     text-decoration: none;
+    color: #FFFFFF;
 }
 
-.main {
-    background-color: #FFFFFF;
+
+.food{
     margin: 60px 460px;
-    width: 1000px;
-    height: 369.38px;
-}
-
-.list-card {
     display: flex;
-    gap: 50px;
+    justify-content: space-between;
+
 }
 
-.card-item {
-    background-color: #ffffff;
-    padding: 40px;
-    border-radius: 15px;
-}
-
-.food-name {
-    color: #333333;
+.heading-1{
+    margin-top: 107.19px ;
+    width: 441px;
+    height: 85px;
     font-size: 37.7px;
-    font-weight: 700px;
-    margin-bottom: 16px;
+    font-weight: 700;
+    color: #333333;
 }
 
-.food-description {
+.text{
+    font-weight: 400px;
     font-size: 15.4px;
     color: #333333;
-    font-weight: 400;
-    margin-bottom: 34.79px;
+    margin-top: 16px;
 }
-.image{
+h2{
+    max-width: 441px;
+    font-weight: 700;
+    font-size: 37.7px;
+}
 
+.text p{
+    max-width: 345.81px;
 }
-.food-image {
-    object-fit: cover;
+
+.img img{
+    height: 365.38px;
+    width: 475px;
+    padding-right: 84px;
+}
+
+.food-list p{
+    text-align: center;
+    color: #C0392B;
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 41px;
+}
+
+.list-card{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card-item{
+    background-color: #FFF9F5;
+    border-radius: 8px;
+}
+
+.card-item img{
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
 }
 
 .footer{
+    background-color: #2C2C2C;
     height: 78px;
-    background-color: #1E1E1E;
-    color: #FFFFFF;
     display: flex;
-    justify-content: space-between;
-    padding: 0 40px;
+    justify-content: center;
     align-items: center;
-}
-  
-.footer-center {
-    text-align: center;
-    font-size: 15.1px;
-    font-weight: 400px;
+    margin-top: 50px;
 }
 
+.footer p {
+    color: #FFFFFF;
+}
